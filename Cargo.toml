@@ -1,0 +1,39 @@
+[package]
+name = "rust_basics"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "ownership_exercises"
+path = "src/ownership_exercises.rs"
+
+[[bin]]
+name = "ownership_challenges"
+path = "src/ownership_challenges.rs"
+
+[[bin]]
+name = "ownership_practice"
+path = "src/ownership_practice.rs"
+
+[[bin]]
+name = "borrowing_practice"
+path = "src/borrowing_practice.rs"
+
+[[bin]]
+name = "borrowing_challenges"
+path = "src/borrowing_challenges.rs"
+
+[[bin]]
+name = "slices_challenges"
+path = "src/slices_challenges.rs"
+
+[[bin]]
+name = "structs_challenges"
+path = "src/structs_challenges.rs"
+
+[dependencies]
+# We use rustls-tls to avoid macOS C-library linking issues
+reqwest = { version = "0.12", features = ["json", "rustls-tls"], default-features = false }
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
